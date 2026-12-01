@@ -1,0 +1,6 @@
+Comparison,b,c,statistic,p_raw,p_holm,significant_0.05
+XGBoost vs Random Forest,297,59,157.77809,0.0,0.0,True
+XGBoost vs Logistic Regression,11537,272,10744.152426,0.0,0.0,True
+XGBoost vs MLP,204,40,108.889344,0.0,0.0,True
+XGBoost vs LightGBM,948,96,693.679119,0.0,0.0,True
+XGBoost vs CN2 Rule Induction,333,31,248.903846,0.0,0.0,True

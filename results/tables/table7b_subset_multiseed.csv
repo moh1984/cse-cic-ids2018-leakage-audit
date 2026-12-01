@@ -1,0 +1,5 @@
+,Accuracy,Accuracy,BalancedAcc,BalancedAcc,MacroF1,MacroF1
+,mean,std,mean,std,mean,std
+Subset,,,,,,
+k=10,0.9765,0.0007,0.8483,0.0023,0.8485,0.0022
+k=62,0.9763,0.0004,0.8309,0.0071,0.8356,0.0066

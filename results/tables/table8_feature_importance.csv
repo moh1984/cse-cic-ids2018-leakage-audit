@@ -1,0 +1,21 @@
+,"MDI (normalised, sums to 1)",Mutual information (nats),Permutation Δ balanced-acc,Permutation SD
+fwd seg size min,0.0697,0.265,0.1694,0.0078
+init fwd win byts,0.1034,0.5796,0.1297,0.0034
+fwd pkts/s,0.0426,0.3825,0.0262,0.0054
+flow iat max,0.0417,0.4304,0.0135,0.0023
+flow pkts/s,0.0347,0.3919,0.0119,0.0036
+flow iat mean,0.0392,0.3857,0.0084,0.0046
+flow duration,0.0451,0.4327,0.0075,0.003
+fwd header len,0.0484,0.4322,0.007,0.0022
+fwd iat std,0.0148,0.2005,0.0059,0.0032
+bwd pkts/s,0.0291,0.3188,0.0058,0.0022
+fwd iat min,0.0256,0.329,0.004,0.0021
+fwd iat max,0.0274,0.4101,0.004,0.004
+fwd pkt len max,0.0125,0.3548,0.0035,0.0001
+fwd iat tot,0.0374,0.4179,0.0035,0.0032
+fwd pkt len mean,0.0145,0.3473,0.0034,0.0005
+init bwd win byts,0.0183,0.2862,0.0034,0.0009
+totlen fwd pkts,0.0301,0.3747,0.0033,0.0005
+idle mean,0.0021,0.0625,0.0032,0.0005
+flow iat std,0.0149,0.22,0.0032,0.0008
+fwd pkt len std,0.0083,0.2301,0.0031,0.0008

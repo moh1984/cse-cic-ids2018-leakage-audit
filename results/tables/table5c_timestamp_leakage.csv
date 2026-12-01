@@ -1,0 +1,3 @@
+Model,Protocol,Accuracy,BalancedAcc,MacroPrecision,MacroRecall,MacroF1,MCC,MacroAUC,TrainSec,PredSec,AmortisedMsPerFlow,ThroughputFlowsSec
+Random Forest,A+timestamp,0.9898,0.9023,0.9698,0.9023,0.9221,0.9685,0.9956,74.2909,0.5423,0.0181,55314.9011
+XGBoost,A+timestamp,0.9922,0.9547,0.9784,0.9547,0.9646,0.9759,0.9996,99.1395,1.1382,0.0379,26357.6318

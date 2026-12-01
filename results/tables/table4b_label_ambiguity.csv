@@ -1,0 +1,7 @@
+metric,value
+ambiguous_groups,164.0
+ambiguous_flows,3058.0
+ambiguous_flows_pct,2.0387
+minority_label_flows,788.0
+irreducible_error_floor_pct,0.5253
+max_attainable_accuracy,0.994747

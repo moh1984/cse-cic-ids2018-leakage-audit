@@ -1,0 +1,16 @@
+Class,total,unavoidable_errors,floor_pct
+DoS-SlowHTTPTest,1015,483,47.586
+Infiltration,1518,200,13.175
+SQL-Injection,87,8,9.195
+DoS-Slowloris,117,1,0.855
+FTP-BruteForce,1532,12,0.783
+BruteForce-Web,611,2,0.327
+Bot,2598,4,0.154
+Benign,122769,77,0.063
+SSH-BruteForce,1616,1,0.062
+DDoS-HOIC,6399,0,0.0
+BruteForce-XSS,230,0,0.0
+DDoS-LOIC-UDP,1730,0,0.0
+DDoS-LOIC-HTTP,5184,0,0.0
+DoS-GoldenEye,389,0,0.0
+DoS-Hulk,4205,0,0.0

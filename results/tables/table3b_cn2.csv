@@ -1,0 +1,2 @@
+Model,Protocol,Accuracy,BalancedAcc,MacroPrecision,MacroRecall,MacroF1,MCC,MacroAUC,TrainSec,PredSec,AmortisedMsPerFlow,ThroughputFlowsSec
+CN2 Rule Induction,A,0.9739,0.7345,0.7693,0.7345,0.7474,0.9189,0.967,588.2959,0.1589,0.0053,188805.0416

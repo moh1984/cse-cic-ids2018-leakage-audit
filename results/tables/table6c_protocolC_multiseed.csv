@@ -1,0 +1,5 @@
+,Accuracy,Accuracy,BalancedAcc,BalancedAcc,UnseenRecall,UnseenRecall,MacroAUC,MacroAUC
+,mean,std,mean,std,mean,std,mean,std
+Model,,,,,,,,
+Random Forest,0.828,0.0005,0.6226,0.0009,0.2469,0.0018,0.8258,0.0045
+XGBoost,0.8354,0.0,0.6403,0.0,0.2835,0.0,0.8107,0.0005

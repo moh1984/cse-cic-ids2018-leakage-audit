@@ -1,0 +1,18 @@
+dropped_feature,reason
+bwd blk rate avg,constant
+bwd byts/b avg,constant
+bwd pkts/b avg,constant
+bwd psh flags,constant
+bwd urg flags,constant
+cwe flag count,duplicate
+dst port,leakage
+fwd blk rate avg,constant
+fwd byts/b avg,constant
+fwd pkts/b avg,constant
+fwd seg size avg,duplicate
+protocol,leakage
+subflow bwd pkts,duplicate
+subflow fwd byts,duplicate
+subflow fwd pkts,duplicate
+syn flag cnt,duplicate
+timestamp,leakage

@@ -1,0 +1,16 @@
+Class,Support,Correct,Recall,CI95_low,CI95_high,CI95_width,Reliable
+SQL-Injection,17,10,0.5882,0.3601,0.7839,0.4238,NO - underpowered
+DoS-Slowloris,23,20,0.8696,0.6787,0.9546,0.2759,NO - underpowered
+BruteForce-XSS,46,43,0.9348,0.825,0.9776,0.1526,NO - underpowered
+DoS-GoldenEye,78,78,1.0,0.9531,1.0,0.0469,NO - underpowered
+BruteForce-Web,122,111,0.9098,0.8457,0.9489,0.1032,yes
+DoS-SlowHTTPTest,203,99,0.4877,0.4198,0.556,0.1362,yes
+Infiltration,304,19,0.0625,0.0404,0.0955,0.0552,yes
+FTP-BruteForce,306,274,0.8954,0.8561,0.9249,0.0688,yes
+SSH-BruteForce,323,323,1.0,0.9882,1.0,0.0118,yes
+DDoS-LOIC-UDP,346,346,1.0,0.989,1.0,0.011,yes
+Bot,520,519,0.9981,0.9892,0.9997,0.0105,yes
+DoS-Hulk,841,841,1.0,0.9955,1.0,0.0045,yes
+DDoS-LOIC-HTTP,1037,1036,0.999,0.9946,0.9998,0.0053,yes
+DDoS-HOIC,1280,1280,1.0,0.997,1.0,0.003,yes
+Benign,24554,24521,0.9987,0.9981,0.999,0.0009,yes

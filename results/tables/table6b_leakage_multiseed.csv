@@ -1,0 +1,9 @@
+,,Accuracy,Accuracy,BalancedAcc,BalancedAcc,MacroF1,MacroF1,MacroAUC,MacroAUC
+,,mean,std,mean,std,mean,std,mean,std
+Model,Protocol,,,,,,,,
+Random Forest,A,0.9763,0.0004,0.8309,0.0071,0.8356,0.0066,0.9745,0.0013
+Random Forest,A+port/protocol,0.9808,0.0004,0.8453,0.0044,0.8554,0.0024,0.9753,0.0018
+Random Forest,A+timestamp,0.9898,0.0001,0.8992,0.0034,0.9183,0.0035,0.9977,0.0018
+XGBoost,A,0.9841,0.0004,0.8565,0.0084,0.8666,0.0096,0.9872,0.0009
+XGBoost,A+port/protocol,0.9844,0.0005,0.8603,0.0076,0.8701,0.0087,0.9883,0.0002
+XGBoost,A+timestamp,0.9917,0.0004,0.9508,0.0049,0.9609,0.0036,0.9997,0.0

@@ -1,0 +1,16 @@
+Class,count,percent
+Benign,122769,81.846
+DDoS-HOIC,6399,4.266
+DDoS-LOIC-HTTP,5184,3.456
+DoS-Hulk,4205,2.803
+Bot,2598,1.732
+DDoS-LOIC-UDP,1730,1.153
+SSH-BruteForce,1616,1.077
+FTP-BruteForce,1532,1.021
+Infiltration,1518,1.012
+DoS-SlowHTTPTest,1015,0.677
+BruteForce-Web,611,0.407
+DoS-GoldenEye,389,0.259
+BruteForce-XSS,230,0.153
+DoS-Slowloris,117,0.078
+SQL-Injection,87,0.058
