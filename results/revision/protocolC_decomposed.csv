@@ -1,0 +1,7 @@
+Model,Unseen,n_test,n_unseen,Accuracy,BalancedAcc,MacroF1,MacroAUC,UnseenRecall,TrainSec
+XGBoost,both,18165,4116,0.8353,0.6403,0.6709,0.8107,0.2835,4.7
+XGBoost,Bot only,16647,2598,0.9115,0.7231,0.7816,0.9866,0.4492,4.7
+XGBoost,Infiltration only,15567,1518,0.8998,0.4985,0.4736,0.5096,0.0,4.7
+Random Forest,both,18165,4116,0.831,0.6292,0.6562,0.8257,0.2602,25.6
+Random Forest,Bot only,16647,2598,0.9059,0.7025,0.7608,0.9655,0.4069,25.6
+Random Forest,Infiltration only,15567,1518,0.9018,0.5037,0.4831,0.5862,0.0092,25.6

@@ -1,0 +1,20 @@
+{
+  "captured_at_utc": "2026-07-31T03:59:04.955834+00:00",
+  "python": "3.12.13",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_physical_cores": 1,
+  "cpu_logical_cores": 2,
+  "ram_total_gb": 12.67,
+  "gpu": "none (CPU only)",
+  "libraries": {
+    "numpy": "2.0.2",
+    "pandas": "2.2.2",
+    "sklearn": "1.9.0",
+    "scipy": "1.16.3",
+    "xgboost": "3.3.0",
+    "lightgbm": "4.7.0",
+    "shap": "0.52.0",
+    "statsmodels": "0.14.6"
+  }
+}

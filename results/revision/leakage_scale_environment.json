@@ -1,0 +1,23 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "n_flows": 3004346,
+  "n_behavioural": 62,
+  "classes": [
+    "Benign",
+    "Bot",
+    "BruteForce-Web",
+    "BruteForce-XSS",
+    "DDoS-HOIC",
+    "DDoS-LOIC-HTTP",
+    "DDoS-LOIC-UDP",
+    "DoS-GoldenEye",
+    "DoS-Hulk",
+    "DoS-SlowHTTPTest",
+    "DoS-Slowloris",
+    "Infiltration",
+    "SQL-Injection",
+    "SSH-BruteForce"
+  ]
+}

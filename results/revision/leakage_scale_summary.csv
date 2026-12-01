@@ -1,0 +1,7 @@
+size_tag,n_flows,Model,Condition,base_bal_acc,delta_mean,delta_sd,n_seeds
+150000,150047,XGBoost,A+port/protocol,0.898,0.0066,0.0034,3
+150000,150047,XGBoost,A+timestamp,0.898,0.0533,0.0026,3
+500000,500042,XGBoost,A+port/protocol,0.8795,0.0026,0.0026,3
+500000,500042,XGBoost,A+timestamp,0.8795,0.0659,0.0166,3
+2000000,2000016,XGBoost,A+port/protocol,0.8565,0.0144,0.0037,3
+2000000,2000016,XGBoost,A+timestamp,0.8565,0.0898,0.0126,3

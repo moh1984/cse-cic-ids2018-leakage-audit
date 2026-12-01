@@ -1,0 +1,14 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "pandas": "2.3.3",
+  "numpy": "2.1.3",
+  "seeds": [
+    42,
+    7,
+    2024
+  ],
+  "ingest_frac": 0.03
+}

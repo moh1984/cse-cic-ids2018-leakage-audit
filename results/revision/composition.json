@@ -1,0 +1,17 @@
+{
+  "Benign": 122769,
+  "DDoS-HOIC": 6399,
+  "DDoS-LOIC-HTTP": 5184,
+  "DoS-Hulk": 4205,
+  "Bot": 2598,
+  "DDoS-LOIC-UDP": 1730,
+  "SSH-BruteForce": 1616,
+  "FTP-BruteForce": 1532,
+  "Infiltration": 1518,
+  "DoS-SlowHTTPTest": 1015,
+  "BruteForce-Web": 611,
+  "DoS-GoldenEye": 389,
+  "BruteForce-XSS": 230,
+  "DoS-Slowloris": 117,
+  "SQL-Injection": 87
+}

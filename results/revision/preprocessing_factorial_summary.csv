@@ -1,0 +1,7 @@
+cell,n_flows,n_classes,base_bal_acc,delta_mean,delta_sd,n_seeds
+"dedup=behavioural, non-finite=deleted",150000,13,0.8842,0.0577,0.0071,3
+"dedup=behavioural, non-finite=imputed",150000,13,0.8924,0.0557,0.0015,3
+"dedup=off, non-finite=deleted",150000,15,0.8594,0.0897,0.0041,3
+"dedup=off, non-finite=imputed",150000,15,0.8631,0.0879,0.0135,3
+"dedup=published, non-finite=deleted",150000,15,0.8565,0.0955,0.0061,3
+"dedup=published, non-finite=imputed",150000,15,0.862,0.0827,0.0156,3
