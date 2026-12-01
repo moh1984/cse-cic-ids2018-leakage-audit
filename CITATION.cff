@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the following."
+title: "Beyond Accuracy: Quantifying Timestamp Leakage in Flow-Based Machine Learning Intrusion Detection on CSE-CIC-IDS2018"
+abstract: >-
+  A reproducible, leakage-controlled evaluation of six machine learning classifiers
+  on CSE-CIC-IDS2018. Quantifies the contribution of each schedule-derived attribute,
+  evaluates under random, temporal and unseen-attack-family protocols, and reports
+  calibration, realisable-perturbation stress testing and deployment cost alongside
+  accuracy. The revision adds a sample-size sweep to two million flows, a decomposition
+  of the unseen-family penalty by family, and a preprocessing ablation over three
+  duplicate-removal keys.
+authors:
+  - family-names: Alkhazaleh
+    given-names: Mohammad
+    affiliation: "Faculty of Information Technology, Isra University, Amman, Jordan"
+    email: m.alkhazaleh@iu.edu.jo
+  - family-names: Baklizi
+    given-names: Mahmoud
+    affiliation: "Faculty of Information Technology, University of Petra, Amman, Jordan"
+  - family-names: Alzghoul
+    given-names: Mosab
+    affiliation: "Faculty of Information Technology, Isra University, Amman, Jordan"
+  - family-names: Alshawabkeh
+    given-names: Hamza
+    affiliation: "Faculty of Information Technology, Isra University, Amman, Jordan"
+    email: hamza.alshawabkeh@iu.edu.jo
+version: "2.0.0"
+date-released: "2026-11-30"
+license: MIT
+keywords:
+  - network intrusion detection
+  - CSE-CIC-IDS2018
+  - data leakage
+  - class imbalance
+  - evaluation methodology
+  - perturbation stress testing
+  - gradient boosting
+repository-code: "https://github.com/moh1984/cse-cic-ids2018-leakage-audit"
