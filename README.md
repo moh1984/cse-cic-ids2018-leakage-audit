@@ -29,7 +29,7 @@ learning classifiers on the CSE-CIC-IDS2018 network intrusion detection benchmar
 | CN2 Rule Induction † | 0.9739 | 0.7345 | 0.7474 | 0.9670 |
 | Logistic Regression | 0.6085 | 0.8443 | 0.5878 | 0.9729 |
 
-† trained on a 25,000-flow subsample; see `paper/manuscript.pdf` §3.5.
+† trained on a 25,000-flow subsample; see Section 3.5 of the paper.
 
 Across five seeds: XGBoost 0.8562 ± 0.0074 balanced accuracy, LightGBM 0.8746 ± 0.0051,
 Random Forest 0.8382 ± 0.0115. All three pairwise gaps exceed the combined standard
@@ -81,9 +81,6 @@ accuracy for XGBoost and +0.068 ± 0.006 for Random Forest, while port and proto
 ├── scripts/
 │   ├── replicate.py                        # Protocol C decomposition + preprocessing factorial
 │   └── leakage_scale.py                    # sample-size sweep to two million flows
-├── paper/
-│   ├── manuscript.pdf                      # the submitted manuscript
-│   └── figures/                            # figures as embedded in the manuscript
 ├── results/
 │   ├── environment.json                    # captured hardware and library versions
 │   ├── results_manifest.json               # machine-readable summary of every result
@@ -254,9 +251,10 @@ Open an issue, or contact the corresponding author, Mohammad Alkhazaleh
   collapsing to twenty-nine and thirty-three distinct behavioural vectors.
 - **Added:** a sample-size sweep to two million flows. The timestamp effect grows with the
   sample and converges on the published 9.4 points.
-- **Changed:** `paper/paper.md` and `paper/paper.docx` are replaced by `paper/manuscript.pdf`.
-  A second copy of the manuscript in Markdown had drifted from the submitted version, which
-  is exactly the failure mode this repository exists to argue against.
+- **Removed:** `paper/paper.md` and `paper/paper.docx`. A second copy of the manuscript in
+  Markdown had drifted from the submitted version, which is exactly the failure mode this
+  repository exists to argue against. The manuscript itself is not redistributed here; cite
+  it through the journal.
 
 ### v1.1 — post-review corrections
 
@@ -283,3 +281,4 @@ Open an issue, or contact the corresponding author, Mohammad Alkhazaleh
 ### v1.0
 
 Initial release.
+
