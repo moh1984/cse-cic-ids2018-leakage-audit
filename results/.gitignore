@@ -1,0 +1,21 @@
+# Dataset — 6.4 GB, downloaded by the notebook, never committed
+data/
+*.csv.gz
+*.parquet
+
+# Run artifacts (results/ holds the committed copy)
+artifacts/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
